@@ -1,0 +1,112 @@
+{
+  "trechos": [
+    {
+      "id": "T-001",
+      "texto": "Documento de PPP do Estado de Minas Gerais. Esta minuta adota critérios de habilitação técnica,\nqualificação econômico-financeira, regras de publicidade e planejamento da contratação. Com base no art. 37 da Constituição Federal e na Lei nº 14.133/2021, os critérios devem\npreservar competitividade, motivação e eficiência. O procedimento também deve assegurar\ntransparência documental, justificativa técnica e rastreabilidade dos estudos preparatórios."
+    }
+  ],
+  "camada_1": [
+    {
+      "nome": "Constituição Federal de 1988",
+      "tipo": "constituicao",
+      "base": "citacao_expressa",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "nome": "Lei nº 14.133/2021",
+      "tipo": "lei",
+      "base": "citacao_expressa",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "nome": "Lei nº 11.079/2004 (PPP)",
+      "tipo": "lei",
+      "base": "inferencia",
+      "evidencias": [
+        "T-001"
+      ]
+    }
+  ],
+  "camada_2": [
+    {
+      "nome": "Princípios do art. 5º da Lei 14.133/2021",
+      "relacao": "fundamenta",
+      "base": "inferencia",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "nome": "Dever de motivação e planejamento da contratação",
+      "relacao": "complementa",
+      "base": "inferencia",
+      "evidencias": [
+        "T-001"
+      ]
+    }
+  ],
+  "camada_3": [
+    {
+      "principio": "publicidade",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "principio": "eficiência",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "principio": "motivação",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "principio": "planejamento",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "principio": "competitividade",
+      "evidencias": [
+        "T-001"
+      ]
+    },
+    {
+      "principio": "transparência",
+      "evidencias": [
+        "T-001"
+      ]
+    }
+  ],
+  "camada_4": [
+    {
+      "id": "A-001",
+      "trecho_id": "T-001",
+      "principio": "competitividade",
+      "artigo_relacionado": "CF/88 art. 37; Lei 14.133/2021 art. 5º",
+      "norma_relacionada": "Lei nº 14.133/2021",
+      "justificativa": "Exigências técnicas precisam demonstrar pertinência e proporcionalidade.",
+      "nivel_alerta": 2,
+      "recomendacao": "Verificar motivação expressa e impacto concorrencial."
+    },
+    {
+      "id": "A-002",
+      "trecho_id": "T-001",
+      "principio": "publicidade",
+      "artigo_relacionado": "CF/88 art. 37",
+      "norma_relacionada": "Constituição Federal de 1988",
+      "justificativa": "Rastreabilidade documental deve estar completa para auditoria.",
+      "nivel_alerta": 2,
+      "recomendacao": "Conferir anexos, estudos e histórico de revisões."
+    }
+  ]
+}

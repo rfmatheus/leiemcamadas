@@ -1,0 +1,18 @@
+digraph LeiEmCamadas {
+rankdir=LR;
+C0 [label="Camada 0: documento analisado"];
+C1 [label="Camada 1: normas citadas diretamente"];
+C2 [label="Camada 2: normas relacionadas"];
+C3 [label="Camada 3: princípios jurídicos"];
+C4 [label="Camada 4: alertas"];
+C0 -> C1 [label="cita/pressupõe"];
+C1 -> C2 [label="expande"];
+C2 -> C3 [label="fundamenta"];
+C3 -> C4 [label="gera alerta"];
+Constitui__o_Federal_de_1988 [shape=box,label="Constituição Federal de 1988"];
+C1 -> Constitui__o_Federal_de_1988;
+Lei_n__14_133_2021 [shape=box,label="Lei nº 14.133/2021"];
+C1 -> Lei_n__14_133_2021;
+Lei_n__11_079_2004__PPP_ [shape=box,label="Lei nº 11.079/2004 (PPP)"];
+C1 -> Lei_n__11_079_2004__PPP_;
+}

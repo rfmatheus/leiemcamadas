@@ -1,0 +1,7 @@
+{
+  "timestamp_utc": "2026-05-03T03:27:47.898801+00:00",
+  "model": "gpt-4.1-mini",
+  "temperature": 0.1,
+  "algorithm_version": "v1.0.0",
+  "document_sha256": "4ae9d7c2caa0455c9b94f46d58b24eed8277e6cba47f078ff00778366e8e11dd"
+}
